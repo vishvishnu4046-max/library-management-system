@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Books</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Manage Books</h1>
+
+    <h2>Add New Book</h2>
+
+    <input
+        type="text"
+        id="title"
+        placeholder="Title"
+    >
+
+    <input
+        type="text"
+        id="author"
+        placeholder="Author"
+    >
+
+    <input
+        type="text"
+        id="category"
+        placeholder="Category"
+    >
+
+    <input
+        type="text"
+        id="isbn"
+        placeholder="ISBN"
+    >
+
+    <input
+        type="number"
+        id="year"
+        placeholder="Year"
+    >
+
+    <input
+        type="number"
+        id="quantity"
+        placeholder="Quantity"
+    >
+
+    <button id="addBtn" onclick="addBook()">
+        Add Book
+    </button>
+
+    <button
+        id="saveBtn"
+        onclick="updateBook()"
+        style="display:none;">
+        Save Changes
+    </button>
+
+    <br><br>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search by title, author or category"
+    >
+
+    <button onclick="searchBooks()">
+        Search
+    </button>
+
+    <br><br>
+
+    <table border="1" width="100%" cellspacing="0" cellpadding="10">
+
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>ISBN</th>
+                <th>Year</th>
+                <th>Quantity</th>
+                <th>Available</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="bookTable">
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <a href="index.html">
+        ⬅ Back to Dashboard
+    </a>
+
+</div>
+
+<script src="books.js"></script>
+
+</body>
+</html>
