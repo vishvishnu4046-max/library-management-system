@@ -1,6 +1,5 @@
-const ISSUE_API = "http://localhost:9000/api/issue";
-const RETURN_API = "http://localhost:9000/api/return";
-
+const ISSUE_API = "https://library-management-system-gpkv.onrender.com/api/issue";
+const RETURN_API = "https://library-management-system-gpkv.onrender.com/api/return";
 async function loadIssuedBooks() {
 
     const response = await fetch(ISSUE_API);

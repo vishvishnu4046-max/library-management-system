@@ -1,5 +1,4 @@
-const API = "http://localhost:9000/api/dashboard";
-
+https://library-management-system-gpkv.onrender.com/api/dashboard
 async function loadDashboard() {
     try {
         const response = await fetch(API);

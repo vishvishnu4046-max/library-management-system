@@ -1,6 +1,5 @@
-const BOOK_API = "http://localhost:9000/api/books";
-const ISSUE_API = "http://localhost:9000/api/issue";
-
+const BOOK_API = "https://library-management-system-gpkv.onrender.com/api/books";
+const ISSUE_API = "https://library-management-system-gpkv.onrender.com/api/issue";
 // Load books into dropdown
 async function loadBooks() {
     const response = await fetch(BOOK_API);
